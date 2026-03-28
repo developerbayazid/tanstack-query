@@ -1,9 +1,11 @@
-import QueryExample from './components/QueryExample';
+import CachingExample from './components/CachingExample';
 
 function App() {
     return (
         <div>
-            <QueryExample />
+            <CachingExample />
+            {/* <MutationExample /> */}
+            {/* <QueryExample /> */}
         </div>
     );
 }
